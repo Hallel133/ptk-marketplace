@@ -1,0 +1,49 @@
+# Porting Toolkit Marketplace
+
+The community index of [Porting Toolkit](https://github.com/Hallel133/Porting-Toolkit)
+plugins, SDKs and projects. Porting Toolkit reads [`index.json`](index.json)
+from this repository (Marketplace tab, `ptk market list`).
+
+## Publish yours
+
+1. Create it: `ptk sdk new my-sdk` or `ptk plugin new my-plugin --kind export`.
+2. Package it: `ptk publish my-sdk` validates it, writes a zip to `dist/`
+   and prints the entry for this index.
+3. Upload the zip, for example to a GitHub release of your own repository,
+   and put its URL in `download`.
+4. Open a pull request that adds the entry to `entries` in `index.json`.
+
+Maintainers check the entry and the package, then merge. Reviewed entries
+get `"reviewed": true` and a ✔ in the app.
+
+## Entry format
+
+```json
+{
+  "id": "nova",
+  "name": "NoVA SDK",
+  "kind": "sdk",
+  "version": "0.1.0",
+  "description": "Adds NoVA boards and their exporter.",
+  "author": "your name",
+  "license": "MIT",
+  "homepage": "https://github.com/you/nova-sdk",
+  "download": "https://github.com/you/nova-sdk/releases/download/v0.1.0/nova-0.1.0.zip",
+  "sha256": "64 hex characters, printed by ptk publish",
+  "reviewed": false,
+  "engines": [],
+  "targets": ["nova-device"]
+}
+```
+
+`kind` is `plugin`, `sdk` or `project`. `download` must be an `https://` URL.
+Full details: [docs/marketplace.md](https://github.com/Hallel133/Porting-Toolkit/blob/main/docs/marketplace.md).
+
+## Rules
+
+- **Never** list game files, extracted assets, decompiled game code, keys or
+  links to pirated copies. Porting Toolkit is a tool: players bring their own
+  game. See [docs/legal.md](https://github.com/Hallel133/Porting-Toolkit/blob/main/docs/legal.md).
+- Only publish work you may share under the license you declare.
+- Plugins are Python code that can do anything the user's account can.
+  Declare the permissions you need, and keep them narrow.
