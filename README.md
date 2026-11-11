@@ -1,12 +1,14 @@
 # Porting Toolkit Marketplace
 
 The community index of [Porting Toolkit](https://github.com/Hallel133/Porting-Toolkit)
-plugins, SDKs and projects. Porting Toolkit reads [`index.json`](index.json)
+game ports, plugins and SDKs. Porting Toolkit reads [`index.json`](index.json)
 from this repository (Marketplace tab, `ptk market list`).
 
 ## Publish yours
 
-1. Create it: `ptk sdk new my-sdk` or `ptk plugin new my-plugin --kind export`.
+1. Create it: a game port is a project (`ptk import <your build>`, then
+   `ptk art --poster cover.png -p my-port` and `ptk pack my-port`); or
+   `ptk sdk new my-sdk`, or `ptk plugin new my-plugin --kind export`.
 2. Package it: `ptk publish my-sdk` validates it, writes a zip to `dist/`
    and prints the entry for this index.
 3. Upload the zip, for example to a GitHub release of your own repository,
@@ -36,7 +38,10 @@ get `"reviewed": true` and a ✔ in the app.
 }
 ```
 
-`kind` is `plugin`, `sdk` or `project`. `download` must be an `https://` URL.
+`kind` is `plugin`, `sdk` or `project` (a game port). Game ports also have
+`game` (the title), `poster` (https URL of the image) and `store` (https URL
+of a page where players get the game). A port never contains the game:
+players need their own copy, which the port checks by SHA-256. `download` must be an `https://` URL.
 Full details: [docs/marketplace.md](https://github.com/Hallel133/Porting-Toolkit/blob/main/docs/marketplace.md).
 
 ## Rules
