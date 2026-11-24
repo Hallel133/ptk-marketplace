@@ -9,11 +9,14 @@ from this repository (Marketplace tab, `ptk market list`).
 1. Create it: a game port is a project (`ptk import <your build>`, then
    `ptk art --poster cover.png -p my-port` and `ptk pack my-port`); or
    `ptk sdk new my-sdk`, or `ptk plugin new my-plugin --kind export`.
-2. Package it: `ptk publish my-sdk` validates it, writes a zip to `dist/`
-   and prints the entry for this index.
-3. Upload the zip, for example to a GitHub release of your own repository,
-   and put its URL in `download`.
-4. Open a pull request that adds the entry to `entries` in `index.json`.
+2. Publish it in one step: `ptk market submit my-sdk` (a game port also
+   needs `--store https://...`). With the GitHub CLI signed in, it packages
+   it, uploads the file to a GitHub release of your fork of this repository,
+   adds the entry to `index.json` on a branch and opens a pull request here.
+   `--dry-run` shows what it would do. In the app: Marketplace → Publish.
+3. By hand instead: `ptk publish my-sdk` writes the zip and prints the
+   entry; upload the zip, put its URL in `download`, and open a pull
+   request adding the entry to `entries` in `index.json`.
 
 Maintainers check the entry and the package, then merge. Reviewed entries
 get `"reviewed": true` and a ✔ in the app.
@@ -39,8 +42,10 @@ get `"reviewed": true` and a ✔ in the app.
 ```
 
 `kind` is `plugin`, `sdk` or `project` (a game port). Game ports also have
-`game` (the title), `poster` (https URL of the image) and `store` (https URL
-of a page where players get the game). A port never contains the game:
+`game` (the title), `poster` (https URL of the image), `store` (https URL
+of a page where players get the game) and `fingerprint` (a few of the game's
+files as `path`, `size` and `sha256`, so players can check their copy before
+downloading; hashes only). A port never contains the game:
 players need their own copy, which the port checks by SHA-256. `download` must be an `https://` URL.
 Full details: [docs/marketplace.md](https://github.com/Hallel133/Porting-Toolkit/blob/main/docs/marketplace.md).
 
