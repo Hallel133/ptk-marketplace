@@ -417,6 +417,45 @@
       "homepage": "https://rpg.hamsterrepublic.com/ohrrpgce/Source"
     },
     {
+      "id": "ps5-export",
+      "name": "PS5 title export (AnyPS5)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Converts a PS5 title from your own decrypted dump into a native Linux or Windows program with AnyPS5's relinker and its system libraries. Experimental: compatibility differs per title.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/ps5-export-1.0.0.zip",
+      "sha256": "4db688e5abd0d2ce118f929eadc7b45fdedde901240085ee60aba308cc6b1b3e",
+      "reviewed": false,
+      "engines": [
+        "ps5"
+      ],
+      "targets": [
+        "linux-x64",
+        "windows-x64",
+        "macos-x64",
+        "macos-arm64"
+      ],
+      "homepage": "https://github.com/boykopovar/AnyPS5"
+    },
+    {
+      "id": "ps5-import",
+      "name": "PS5 title import",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Reads a PS5 title from your own dump (eboot.bin, sce_sys/param.json, sce_module/): title, ID, version, and whether its executables are decrypted ELF files that AnyPS5 can convert. Nothing is decrypted.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/ps5-import-1.0.0.zip",
+      "sha256": "472c68320401ec5c2007b3989c9c411d8add7f88470142d623306723a2e71b2c",
+      "reviewed": false,
+      "engines": [
+        "ps5"
+      ],
+      "targets": [],
+      "homepage": "https://github.com/boykopovar/AnyPS5"
+    },
+    {
       "id": "quake-export",
       "name": "Quake export (vkQuake)",
       "kind": "plugin",
