@@ -1,4 +1,402 @@
 {
   "schema_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "build-export",
+      "name": "Build engine export (Raze)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and other Build engine games on macOS and Windows with Raze.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/build-export-1.0.0.zip",
+      "sha256": "a701eec04a5f35384476a55bae3ceeb7d25a7e2e5ba970106b512cdc4380219b",
+      "reviewed": false,
+      "engines": [
+        "build"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/ZDoom/Raze"
+    },
+    {
+      "id": "daggerfall-export",
+      "name": "Daggerfall export (Daggerfall Unity)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs The Elder Scrolls II: Daggerfall (its ARENA2 folder) on macOS, Windows and Linux with Daggerfall Unity.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/daggerfall-export-1.0.0.zip",
+      "sha256": "cfc45780de9032a2ae00a8f4a4e8f65ee13fde99ef527aa14abcde8a9102d0be",
+      "reviewed": false,
+      "engines": [
+        "xngine"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/Interkarma/daggerfall-unity"
+    },
+    {
+      "id": "doom-export",
+      "name": "Doom engine export (UZDoom)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Doom, Doom II, Heretic, Hexen, Strife and Freedoom (their IWADs) on macOS, Windows and Linux with UZDoom, the maintained continuation of GZDoom.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/doom-export-1.0.0.zip",
+      "sha256": "c442fdf8d6cc8fe4582b69d9fe18305fde141875497769317124d696681461d3",
+      "reviewed": false,
+      "engines": [
+        "doom"
+      ],
+      "targets": [
+        "macos-arm64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/UZDoom/UZDoom"
+    },
+    {
+      "id": "doom3-export",
+      "name": "Doom 3 export (dhewm3)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Doom 3 and Resurrection of Evil (base/*.pk4) on Windows and Linux with dhewm3, and on macOS with a dhewm3 app you choose.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/doom3-export-1.0.0.zip",
+      "sha256": "1d651b3b1e728e3ad9b342db2eb60976b5677e2d2e03c6e15566f46255910b12",
+      "reviewed": false,
+      "engines": [
+        "idtech4"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/dhewm/dhewm3"
+    },
+    {
+      "id": "exult-export",
+      "name": "Ultima VII export (Exult)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Ultima VII: The Black Gate and Serpent Isle (their STATIC/ data) on macOS with Exult.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/exult-export-1.0.0.zip",
+      "sha256": "8bd02a8f4d5a37c6c1f3d781571fe46d6583bd3fd399eb13d7bf54bed09bb8a1",
+      "reviewed": false,
+      "engines": [
+        "exult"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/exult/exult"
+    },
+    {
+      "id": "goldsrc-export",
+      "name": "Half-Life export (Xash3D FWGS)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Half-Life (its valve/ folder) with Xash3D FWGS, an open GoldSrc-compatible engine you provide.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/goldsrc-export-1.0.0.zip",
+      "sha256": "36b4bdbaad6da938db5afa1eb5ff766ed6da52120634a624b38f9990195f3151",
+      "reviewed": false,
+      "engines": [
+        "goldsrc"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/FWGS/xash3d-fwgs"
+    },
+    {
+      "id": "infinity-export",
+      "name": "Infinity Engine export (GemRB)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Baldur's Gate, Baldur's Gate II, Icewind Dale and Planescape: Torment (chitin.key and their .bif data) on macOS, Windows and Linux with GemRB.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/infinity-export-1.0.0.zip",
+      "sha256": "d65516053cd5d28d3780ef05498e8d37e406804539c38668921f65a2c593f9c9",
+      "reviewed": false,
+      "engines": [
+        "infinity"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/gemrb/gemrb"
+    },
+    {
+      "id": "jedi-export",
+      "name": "Dark Forces export (The Force Engine)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Star Wars: Dark Forces (DARK.GOB and its other .GOB files) on Windows with The Force Engine.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/jedi-export-1.0.0.zip",
+      "sha256": "3c8153f9ebeef5d5f1d5d67c101ded0919526486745fe0d14e0f3c5a13880607",
+      "reviewed": false,
+      "engines": [
+        "jedi"
+      ],
+      "targets": [
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/luciusDXL/TheForceEngine"
+    },
+    {
+      "id": "morrowind-export",
+      "name": "Morrowind export (OpenMW)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs The Elder Scrolls III: Morrowind (Data Files with Morrowind.esm, Tribunal and Bloodmoon) on macOS and Linux with OpenMW.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/morrowind-export-1.0.0.zip",
+      "sha256": "4c0b8958c5c79941de2f636095b696eabc704d9965a0c00c0cb4872dfb4d079f",
+      "reviewed": false,
+      "engines": [
+        "openmw"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/OpenMW/openmw"
+    },
+    {
+      "id": "mugen-export",
+      "name": "M.U.G.E.N export (Ikemen GO)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs M.U.G.E.N content (chars/, stages/, data/) on macOS, Windows and Linux with Ikemen GO.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/mugen-export-1.0.0.zip",
+      "sha256": "3c1130f99dd4d8ea5700d24a6cb7d7e2493acb2c3586359860a9fa138ba4a4ca",
+      "reviewed": false,
+      "engines": [
+        "mugen"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/ikemen-engine/Ikemen-GO"
+    },
+    {
+      "id": "nscripter-export",
+      "name": "NScripter export (ONScripter)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs NScripter visual novels (nscript.dat, .nsa archives) with an ONScripter build you provide.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/nscripter-export-1.0.0.zip",
+      "sha256": "4f8781e881a730ab9aa4b3866aa43c42589446d3d18194765200d5d9a958d78d",
+      "reviewed": false,
+      "engines": [
+        "nscripter"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://onscripter.osdn.jp/onscripter.html"
+    },
+    {
+      "id": "ohrrpgce-export",
+      "name": "OHRRPGCE export",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs OHRRPGCE games (.rpg files) with the OHRRPGCE player you provide.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/ohrrpgce-export-1.0.0.zip",
+      "sha256": "0664f9cfdfc3de4d1096619da038cfe56879aa1e5f495688ac628f52a427eb8a",
+      "reviewed": false,
+      "engines": [
+        "ohrrpgce"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://rpg.hamsterrepublic.com/ohrrpgce/Source"
+    },
+    {
+      "id": "quake-export",
+      "name": "Quake export (vkQuake)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Quake (its id1/ folder and mission packs) on Windows and Linux with vkQuake, and on macOS with a Quake port app you choose.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/quake-export-1.0.0.zip",
+      "sha256": "455ac497836ec5c2d036438ce0bedbf011ed65f26c49aa15f7b4afe2606671e8",
+      "reviewed": false,
+      "engines": [
+        "quake"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/Novum/vkQuake"
+    },
+    {
+      "id": "quake2-export",
+      "name": "Quake II export (Yamagi Quake II)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Quake II (its baseq2/ folder) on Windows with Yamagi Quake II, and on macOS and Linux with a Yamagi build you choose.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/quake2-export-1.0.0.zip",
+      "sha256": "7f0e30c1d235b19abba7fcdea412480290d76f617a6d29574d069ef6b6025a5c",
+      "reviewed": false,
+      "engines": [
+        "idtech2"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/yquake2/yquake2"
+    },
+    {
+      "id": "quake3-export",
+      "name": "Quake III Arena export (ioquake3)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Quake III Arena (its baseq3/ folder) on macOS, Windows and Linux with ioquake3.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/quake3-export-1.0.0.zip",
+      "sha256": "390d93be5ca98058eaad15fbe97c6b9f1ce1fb547d44603157dd9ca7087d7b95",
+      "reviewed": false,
+      "engines": [
+        "idtech3"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/ioquake/ioq3"
+    },
+    {
+      "id": "scummvm-export",
+      "name": "ScummVM export (SCUMM, AGI, AGS, Wintermute, Freescape)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs LucasArts SCUMM, Sierra AGI, Adventure Game Studio, Wintermute and Freescape games on macOS, Windows and Linux with ScummVM, from the game's own data files.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/scummvm-export-1.0.0.zip",
+      "sha256": "15dbd872138f7b93e60c8bd90fab2159c51c954801b04f9c2c7c820503111d6a",
+      "reviewed": false,
+      "engines": [
+        "scumm",
+        "agi",
+        "ags",
+        "wintermute",
+        "freescape"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://www.scummvm.org"
+    },
+    {
+      "id": "stratagus-export",
+      "name": "Stratagus export",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Stratagus games (Wargus, Stargus and others: a folder with scripts/stratagus.lua) with a Stratagus build you provide.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/stratagus-export-1.0.0.zip",
+      "sha256": "e9d68f93fc41eb6fc114af830299d6237050c61b546bdefe948b1a2472dec811",
+      "reviewed": false,
+      "engines": [
+        "stratagus"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/Wargus/stratagus"
+    },
+    {
+      "id": "wolf3d-export",
+      "name": "Wolfenstein 3D export (ECWolf)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Wolfenstein 3D and Spear of Destiny (VSWAP.*, GAMEMAPS.*) on macOS and Windows with ECWolf.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/wolf3d-export-1.0.0.zip",
+      "sha256": "bda9d0aa221f003b0e2fd60eaf964a76e87fa850ec75e22aad873201f41e6784",
+      "reviewed": false,
+      "engines": [
+        "wolf3d"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://bitbucket.org/ecwolf/ecwolf"
+    }
+  ]
 }

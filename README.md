@@ -4,6 +4,15 @@ The community index of [Porting Toolkit](https://github.com/Hallel133/Porting-To
 game ports, plugins and SDKs. Porting Toolkit reads [`index.json`](index.json)
 from this repository (Marketplace tab, `ptk market list`).
 
+## Runtime plugins from Porting Toolkit
+
+`plugins/` holds the export plugins that run classic games on open-source
+runtimes (ScummVM, UZDoom, vkQuake, GemRB, OpenMW, Ikemen GO...). Their
+source is in [marketplace/plugins](https://github.com/Hallel133/Porting-Toolkit/tree/main/marketplace/plugins);
+the zips here are built from it with `tools/build_marketplace.py`. A plugin
+downloads its runtime (an official release, SHA-256 checked) only when you
+export, and never includes any game.
+
 ## Publish yours
 
 1. Create it: a game port is a project (`ptk import <your build>`, then
