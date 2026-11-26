@@ -222,6 +222,27 @@
       "homepage": "https://github.com/ruffle-rs/ruffle"
     },
     {
+      "id": "fna-export",
+      "name": "XNA export (FNA)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Microsoft XNA 4 games on macOS and Linux with FNA, from an FNA kit you build once (FNA with its XNA assemblies, fnalibs and MonoKickstart).",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/fna-export-1.0.0.zip",
+      "sha256": "9e243614d88a5089f22cf0071d6e1afeb9dc96e69e35c993fa2ca17b3175ee6f",
+      "reviewed": false,
+      "engines": [
+        "xna"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://fna-xna.github.io"
+    },
+    {
       "id": "fs2-export",
       "name": "FreeSpace 2 export (FreeSpace Open)",
       "kind": "plugin",
