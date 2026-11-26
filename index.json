@@ -91,6 +91,28 @@
       "homepage": "https://github.com/Interkarma/daggerfall-unity"
     },
     {
+      "id": "defold-export",
+      "name": "Defold export",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Defold games (game.projectc, game.arcd) on macOS, Windows and Linux with the Defold engine of the exact version the game was built with, downloaded from Defold.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/defold-export-1.0.0.zip",
+      "sha256": "2b8a843676ac4e38b6e14c167bd10ff3d6b0365fe168cfe2ae02e662a4affaca",
+      "reviewed": false,
+      "engines": [
+        "defold"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://defold.com"
+    },
+    {
       "id": "doom-export",
       "name": "Doom engine export (UZDoom)",
       "kind": "plugin",
