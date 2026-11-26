@@ -2,6 +2,28 @@
   "schema_version": 1,
   "entries": [
     {
+      "id": "alephone-export",
+      "name": "Marathon export (Aleph One)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Marathon, Marathon 2, Marathon Infinity and other Aleph One scenarios (Shapes, Sounds, Map files) on macOS and Windows with Aleph One.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/alephone-export-1.0.0.zip",
+      "sha256": "fcfbc1c862725e03e0276ecc14b9593b0a823aa3571c1b5a5607ab1ca2699dbd",
+      "reviewed": false,
+      "engines": [
+        "alephone"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/Aleph-One-Marathon/alephone"
+    },
+    {
       "id": "build-export",
       "name": "Build engine export (Raze)",
       "kind": "plugin",
@@ -22,6 +44,29 @@
         "linux-x64"
       ],
       "homepage": "https://github.com/ZDoom/Raze"
+    },
+    {
+      "id": "cocos2dx-export",
+      "name": "Cocos2d-x export (Lua and JavaScript games)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Cocos2d-x games written in Lua or JavaScript (src/, res/) on macOS, Windows and Linux with the Cocos2d-x simulator of the same version, which you build once from Cocos2d-x's source.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/cocos2dx-export-1.0.0.zip",
+      "sha256": "163eb0d08e94b7a17d550d82bf1e1e9dceebeb14b03aa95a1eb4769ece8e05df",
+      "reviewed": false,
+      "engines": [
+        "cocos2dx-js",
+        "cocos2dx-lua"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/cocos2d/cocos2d-x"
     },
     {
       "id": "daggerfall-export",
@@ -89,6 +134,28 @@
       "homepage": "https://github.com/dhewm/dhewm3"
     },
     {
+      "id": "dos-export",
+      "name": "Gold Box export (DOSBox Staging)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs SSI Gold Box games (Pool of Radiance and others: .DAX data) on macOS, Windows and Linux with DOSBox Staging.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/dos-export-1.0.0.zip",
+      "sha256": "62b19bdf4ee5998c899a6a45ec664dac8df0e132996d79358eb6c6f0b6e0d8a9",
+      "reviewed": false,
+      "engines": [
+        "goldbox"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/dosbox-staging/dosbox-staging"
+    },
+    {
       "id": "exult-export",
       "name": "Ultima VII export (Exult)",
       "kind": "plugin",
@@ -109,6 +176,50 @@
         "linux-x64"
       ],
       "homepage": "https://github.com/exult/exult"
+    },
+    {
+      "id": "flash-export",
+      "name": "Flash export (Ruffle)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Flash games (.swf), including Flixel games, on macOS, Windows and Linux with the Ruffle desktop player.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/flash-export-1.0.0.zip",
+      "sha256": "68ea01a11b8dbfcff5e31d0e68bda2494ff88367fc70301a62414353db2ca20b",
+      "reviewed": false,
+      "engines": [
+        "flash"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/ruffle-rs/ruffle"
+    },
+    {
+      "id": "fs2-export",
+      "name": "FreeSpace 2 export (FreeSpace Open)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs FreeSpace 2 (its .vp archives) on macOS, Windows and Linux with FreeSpace Open.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/fs2-export-1.0.0.zip",
+      "sha256": "af6cd6bdc5bc7edac79c26c58588e2e78b2ca2a42836621921a1ea79f2bde935",
+      "reviewed": false,
+      "engines": [
+        "fs2"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/scp-fs2open/fs2open.github.com"
     },
     {
       "id": "goldsrc-export",
@@ -329,6 +440,50 @@
       "homepage": "https://github.com/ioquake/ioq3"
     },
     {
+      "id": "rpgmaker2k-export",
+      "name": "RPG Maker 2000/2003 export (EasyRPG Player)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs RPG Maker 2000 and 2003 games (RPG_RT.ldb, RPG_RT.lmt) on macOS, Windows and Linux with EasyRPG Player.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/rpgmaker2k-export-1.0.0.zip",
+      "sha256": "33a0801410bdafa5350d8c24b2774cda520b4e7b5f361f4a3a057326b27ff0e2",
+      "reviewed": false,
+      "engines": [
+        "rpgmaker2k"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/EasyRPG/Player"
+    },
+    {
+      "id": "scratch-export",
+      "name": "Scratch export (TurboWarp)",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs Scratch projects (.sb3, .sb2) on macOS, Windows and Linux with TurboWarp Desktop.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/scratch-export-1.0.0.zip",
+      "sha256": "ab47144609f42f9385fb1c656e16d7b9ff24c5f1f4e83d5554519167ae60879a",
+      "reviewed": false,
+      "engines": [
+        "scratch"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/TurboWarp/desktop"
+    },
+    {
       "id": "scummvm-export",
       "name": "ScummVM export (SCUMM, AGI, AGS, Wintermute, Freescape)",
       "kind": "plugin",
@@ -375,6 +530,28 @@
         "linux-x64"
       ],
       "homepage": "https://github.com/Wargus/stratagus"
+    },
+    {
+      "id": "tic80-export",
+      "name": "TIC-80 export",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "description": "Runs TIC-80 fantasy-console carts (.tic) on macOS, Windows and Linux with TIC-80.",
+      "author": "Porting Toolkit contributors",
+      "license": "MIT",
+      "download": "https://raw.githubusercontent.com/Hallel133/ptk-marketplace/main/plugins/tic80-export-1.0.0.zip",
+      "sha256": "f1347ca7318760b8a485c4d4f3352c3129336116601378d030ab160256d8d0ad",
+      "reviewed": false,
+      "engines": [
+        "tic80"
+      ],
+      "targets": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "linux-x64"
+      ],
+      "homepage": "https://github.com/nesbox/TIC-80"
     },
     {
       "id": "wolf3d-export",
